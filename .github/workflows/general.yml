@@ -81,7 +81,7 @@ jobs:
           persist-credentials: false
 
       - name: Install shfmt
-        uses: taiki-e/install-action@17db32337b3715288dea8304bf85edea507ed2df # v2.91.4
+        uses: taiki-e/install-action@22bcfa50df7492e061fabef284e558f934ac863e # v2.91.9
         with:
           tool: shfmt@3.14.1
           fallback: none
@@ -101,7 +101,7 @@ jobs:
           persist-credentials: false
 
       - name: Install shellcheck and shfmt
-        uses: taiki-e/install-action@17db32337b3715288dea8304bf85edea507ed2df # v2.91.4
+        uses: taiki-e/install-action@22bcfa50df7492e061fabef284e558f934ac863e # v2.91.9
         with:
           tool: shellcheck@0.11.0,shfmt@3.14.1
           fallback: none
